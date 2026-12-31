@@ -1,0 +1,13 @@
+# Local secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Go build output
+api/bin/
+
+# macOS
+.DS_Store

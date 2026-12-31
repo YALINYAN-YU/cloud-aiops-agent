@@ -57,9 +57,9 @@ A small e-commerce platform with order, payment, and inventory services.
 ## Phase 1: Minimal end-to-end version (core)
 
 ### 1.1 Project setup
-- [ ] Folder structure for the Go API, Python MCP tools, Python agent, and data generator
-- [ ] Docker Compose with MariaDB
-- [ ] `.env.example`, and a `.gitignore` that excludes `.env`
+- [x] Folder structure for the Go API, Python MCP tools, Python agent, and data generator
+- [x] Docker Compose with MariaDB
+- [x] `.env.example`, and a `.gitignore` that excludes `.env`
 
 Done when: MariaDB starts with one command.
 
