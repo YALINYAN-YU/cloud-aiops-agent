@@ -93,7 +93,7 @@ service -> pod -> node -> VM -> host -> switch
 
 Two relationship types are kept separate:
 
-- `depends_on`: one service needs another, such as `order-service` and `payment-service`.
+- `depends_on`: one resource needs another, such as `order-service` and `payment-service`, or a host and its switch.
 - `runs_on`: a resource is hosted by another, such as a pod on a node.
 
 Every resource and relationship records its `source` and `last_seen_at`, so stale data can be flagged.
@@ -112,6 +112,6 @@ Phase 7 adds timeouts and retries, structured logs, Prometheus metrics, tests in
 
 ## Open decisions
 
-- [ ] Resource schema: PLAN.md currently lists one `resources` table for all types; confirm this or split by layer (step 1.2)
-- [ ] Reference time for deciding that a record is stale, since the data uses fixed timestamps (step 1.2)
+- [x] Resource schema: one `resources` table for all layers, with `owner_team` as a column and other type-specific fields in JSON (step 1.2)
+- [x] Reference time for deciding that a record is stale: the fixed `dataset_now` in `datagen/config.json` (step 1.2)
 - [ ] How the caller's identity reaches the API before the gateway exists (Phase 3)

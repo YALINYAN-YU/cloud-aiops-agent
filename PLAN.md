@@ -64,13 +64,13 @@ A small e-commerce platform with order, payment, and inventory services.
 Done when: MariaDB starts with one command.
 
 ### 1.2 Minimal data
-- [ ] Tables: `resources`, `dependencies`, `changes`, `metrics`, `alerts`
-- [ ] `resources` records layer, type, and metadata; `dependencies` records relationship type (`depends_on`, `runs_on`) and metadata
-- [ ] Every resource and dependency stores `source` and `last_seen_at`
-- [ ] Generator with a fixed random seed and fixed timestamps, about 20 resources across all three layers, one fault
-- [ ] At least one complete chain from a service down to a switch
-- [ ] A few unrelated changes, so the answer is not the only change in the table
-- [ ] Ground truth in a separate file that the API, tools, and agent cannot read
+- [x] Tables: `resources`, `dependencies`, `changes`, `metrics`, `alerts`
+- [x] `resources` records layer, type, and metadata; `dependencies` records relationship type (`depends_on`, `runs_on`) and metadata
+- [x] Every resource and dependency stores `source` and `last_seen_at`
+- [x] Generator with a fixed random seed and fixed timestamps, about 20 resources across all three layers, one fault
+- [x] At least one complete chain from a service down to a switch
+- [x] A few unrelated changes, so the answer is not the only change in the table
+- [x] Ground truth in a separate file that the API, tools, and agent cannot read
 
 Done when: one command loads the same data every time.
 
